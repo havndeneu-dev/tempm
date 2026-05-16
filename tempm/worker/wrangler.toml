@@ -1,0 +1,20 @@
+name = "temp-mail-worker"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+workers_dev = true
+account_id = "d51307c69188c446bbe0245bcac15549"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "temp-mail-db"
+database_id = "478046a0-65a3-4d1b-80a9-e3570279add6"
+
+[triggers]
+crons = ["0 3 * * *"]
+
+[vars]
+# Comma-separated list of allowed frontend origins (for CORS)
+ALLOWED_ORIGINS = "http://localhost:3000"
+# ADMIN_PASSWORD is stored as a Wrangler secret (not in this file).
+# Set it with: cd worker && npx wrangler secret put ADMIN_PASSWORD
