@@ -1,6 +1,15 @@
-node_modules/
-.wrangler/
-dist/
-.dev.vars
-.env
-*.log
+node_modules
+.next
+.env*.local
+.wrangler
+.vercel
+.env.deploy.local
+
+# OpenNext
+.open-next
+
+# wrangler files
+.dev.vars*
+!.dev.vars.example
+
+!.env.example
